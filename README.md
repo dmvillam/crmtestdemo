@@ -2,7 +2,7 @@
 
 Sistema de gestión de tareas y notificaciones desarrollada en Laravel 9
 
-El sistema permite registrar usuarios, asignarle tareas a cada usuario, y crear notificaciones para dichas tareas, que serán hechas mediante correo electrónico.
+El sistema permite registrar usuarios, asignarle tareas a cada usuario, y crear notificaciones para dichas tareas, que serán hechas mediante correo electrónico (o alternativamente SMS).
 
 Así mismo el sistema cuenta con una vista para generar reportes en PDF para las tareas existentes.
 
