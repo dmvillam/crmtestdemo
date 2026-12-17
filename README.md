@@ -1,3 +1,3 @@
 # Aplicación de notificaciones basada en Laravel
- 
-!(https://imgur.com/KAF4kS3)
+
+![Portal principal](https://imgur.com/KAF4kS3)
